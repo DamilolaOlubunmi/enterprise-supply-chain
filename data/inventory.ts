@@ -8,8 +8,8 @@ export interface InventoryItem{
 
 export const MOCK_INVENTORY: InventoryItem[] = [
     {
-        id: "1";
-        name: "Industrial steel shelving";
+        id: "1",
+        name: "Industrial steel shelving",
         sku: "SHLV-STL-001",
         quantity: 45,
         location: "Aisle 4, Shelf B",
